@@ -1,3 +1,5 @@
 # Write your MySQL query statement below
-select distinct author_id as id from Views
-where author_id = viewer_id order by author_id asc;
+SELECT DISTINCT author_id as id
+FROM views
+WHERE author_id = viewer_id
+ORDER BY id
